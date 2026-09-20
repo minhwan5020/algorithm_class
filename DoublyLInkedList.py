@@ -149,3 +149,18 @@ L.insert_after(20,25)
 
 print("\nAfter insert: ", end="")
 L.print_forward()
+
+
+L.delete_first()
+L.delete_last()
+L.delete(25)
+
+print("\nAffter delete: ", end=" ")
+L.print_forward()
+
+node = L.search(30)
+
+if node is not None:
+    print("\nFound: ", node.data)
+else:
+    print("Not found")
